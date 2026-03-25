@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ApiCoreEmpleadosRoutes/ApiCoreEmpleadosRoutes.csproj" />
+  <Project Path="NugetApiModels/NugetApiModels.csproj" />
+</Solution>

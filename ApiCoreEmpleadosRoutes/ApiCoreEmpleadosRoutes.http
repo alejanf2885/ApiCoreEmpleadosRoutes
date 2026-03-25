@@ -1,0 +1,6 @@
+@ApiCoreEmpleadosRoutes_HostAddress = http://localhost:5037
+
+GET {{ApiCoreEmpleadosRoutes_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
